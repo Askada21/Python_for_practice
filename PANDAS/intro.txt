@@ -41,9 +41,13 @@ df.duplicated() - duplicate
 df.nunique() - Подсчитываем количество уникальных значений в каждом столбце.
 pd.to_datetime() - преобразовывает текст в специальный тип данных для работы с датами.
 
+
 np.ceil() -	Округляет число вверх
 .clip(lower=0) - Заменяет отрицательные значения на 0
 .astype(int) -	Преобразовывает значения в целые числа
 
 fetchall() — takes all the rows from the SQL query result and passes them to Python. (Get all remaining result rows)
 fetchone() - Get one next result row
+
+from datetime import datetime
+strptime() - converts a string into a datetime object according to a specified format.
